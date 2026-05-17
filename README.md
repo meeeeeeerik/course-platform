@@ -2,6 +2,8 @@
 
 A full-featured online learning platform built with React, TypeScript, Redux Toolkit, and Material UI.
 
+🚀 **Live demo:** [course-platform-app.netlify.app](https://course-platform-app.netlify.app)
+
 ## Tech Stack
 
 - **React 18** + **TypeScript**
